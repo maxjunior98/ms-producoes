@@ -15,6 +15,7 @@ O projeto *MS Produções* serve como página web para estúdio de fotos e víde
 - **React 19.3**
 - **Tailwind CSS 4.3**
 - **ESLint 9:** com a configuração `eslint-config-next`.
+- **Firebase Hosting:** hospedagem do site estático, configurada em `firebase.json` e `.firebaserc` (projeto `ms-producoes`). Requer a CLI `firebase-tools` instalada e autenticada.
 
 ## Pré-requisitos
 
@@ -35,7 +36,9 @@ O projeto *MS Produções* serve como página web para estúdio de fotos e víde
 | `npm run dev` | Sobe o servidor de desenvolvimento em `http://localhost:3000`. |
 | `npm run build` | Gera o site estático na pasta `out`. |
 | `npm run lint` | Verifica o código com o ESLint. |
-| `npm run start` | Não se aplica ao projeto: `next start` não funciona com exportação estática. Para ver o build, sirva a pasta `out` com um servidor estático. |
+| `npm run preview` | Gera o build e serve a pasta `out` localmente pelo emulador do Firebase Hosting, em `http://127.0.0.1:5000`. |
+| `npm run deploy` | Gera o build e publica no Firebase Hosting. |
+| `npm run start` | Não se aplica ao projeto: `next start` não funciona com exportação estática. Use `npm run preview`. |
 
 ## Deploy
 
