@@ -1,0 +1,46 @@
+# MS Produções
+O projeto *MS Produções* serve como página web para estúdio de fotos e vídeos feitos e editados por fotografos profissionais focados em eventos, artistas, pessoas e ambientes.
+
+## Sobre
+
+
+## Funcionalidades
+
+
+## Tecnologias
+
+- **Node.js 24 (LTS):** versão fixada em `.nvmrc` e no campo `engines` do `package.json`.
+- **npm:** gerenciador de pacotes.
+- **Next.js 16.4.6:** App Router, em JavaScript, com exportação estática (`output: "export"`).
+- **React 19.3**
+- **Tailwind CSS 4.3**
+- **ESLint 9:** com a configuração `eslint-config-next`.
+
+## Pré-requisitos
+
+
+## Configurações
+
+
+## Como Usar
+
+
+## Estrutura do Projeto
+
+
+## Scripts
+
+| Comando | O que faz |
+|---|---|
+| `npm run dev` | Sobe o servidor de desenvolvimento em `http://localhost:3000`. |
+| `npm run build` | Gera o site estático na pasta `out`. |
+| `npm run lint` | Verifica o código com o ESLint. |
+| `npm run start` | Não se aplica ao projeto: `next start` não funciona com exportação estática. Para ver o build, sirva a pasta `out` com um servidor estático. |
+
+## Deploy
+
+
+## Licença
+
+
+## Contato
