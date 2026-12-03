@@ -10,9 +10,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "preview": "npm run build && firebase emulators:start --only hosting:dev",
-    "deploy:dev": "npm run build && firebase deploy --only hosting:dev",
-    "deploy:prd": "npm run build && firebase deploy --only hosting:prd"
+    "preview": "npm run build && firebase emulators:start --only hosting:dev --project dev",
+    "deploy:dev": "npm run build && firebase deploy --only hosting:dev --project dev",
+    "deploy:prd": "npm run build && firebase deploy --only hosting:prd --project prd"
   },
   "dependencies": {
     "next": "16.4.6",

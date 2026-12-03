@@ -15,7 +15,7 @@ O projeto *MS Produções* serve como página web para estúdio de fotos e víde
 - **React 19.3**
 - **Tailwind CSS 4.3**
 - **ESLint 9:** com a configuração `eslint-config-next`.
-- **Firebase Hosting:** hospedagem do site estático, configurada em `firebase.json` e `.firebaserc` (projeto `ms-producoes`). Requer a CLI `firebase-tools` instalada e autenticada.
+- **Firebase Hosting:** hospedagem do site estático, configurada em `firebase.json` e `.firebaserc` (projetos `ms-producoes-dev` e `ms-producoes`). Requer a CLI `firebase-tools` instalada e autenticada.
 
 ## Pré-requisitos
 
@@ -47,12 +47,12 @@ O deploy é automático pelo GitHub Actions (`.github/workflows/deploy.yml`), a 
 
 | Branch | Ambiente | Endereço |
 |---|---|---|
-| `dev` | dev | https://dev-ms-producoes.web.app |
-| `main` | prd | https://ms-producoes.web.app |
+| `dev` | dev (projeto `ms-producoes-dev`) | https://ms-producoes-dev.web.app |
+| `main` | prd (projeto `ms-producoes`) | https://ms-producoes.web.app |
 
 O workflow instala as dependências, roda o lint, gera o build e publica no site do Firebase Hosting correspondente. O ambiente dev envia o cabeçalho `X-Robots-Tag: noindex` para não aparecer em buscadores.
 
-Requer o segredo `FIREBASE_SERVICE_ACCOUNT_MS_PRODUCOES` no repositório do GitHub, com a chave JSON de uma conta de serviço do projeto Firebase.
+Cada ambiente é um projeto Firebase separado e requer um segredo próprio no repositório do GitHub, com a chave JSON da conta de serviço do projeto: `FIREBASE_SERVICE_ACCOUNT_MS_PRODUCOES_DEV` (dev) e `FIREBASE_SERVICE_ACCOUNT_MS_PRODUCOES` (prd).
 
 ## Licença
 

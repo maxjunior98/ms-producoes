@@ -1,7 +1,7 @@
 name: Deploy
 
-# dev  -> https://dev-ms-producoes.web.app
-# main -> https://ms-producoes.web.app
+# dev  -> projeto ms-producoes-dev -> https://ms-producoes-dev.web.app
+# main -> projeto ms-producoes     -> https://ms-producoes.web.app
 on:
   push:
     branches:
@@ -19,12 +19,10 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     environment: ${{ github.ref_name == 'main' && 'prd' || 'dev' }}
-    env:
-      HOSTING_TARGET: ${{ github.ref_name == 'main' && 'prd' || 'dev' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -35,9 +33,20 @@ jobs:
 
       - run: npm run build
 
-      - uses: FirebaseExtended/action-hosting-deploy@v0
+      - name: Deploy dev
+        if: github.ref_name == 'dev'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MS_PRODUCOES_DEV }}
+          projectId: ms-producoes-dev
+          target: dev
+          channelId: live
+
+      - name: Deploy prd
+        if: github.ref_name == 'main'
+        uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MS_PRODUCOES }}
           projectId: ms-producoes
-          target: ${{ env.HOSTING_TARGET }}
+          target: prd
           channelId: live
