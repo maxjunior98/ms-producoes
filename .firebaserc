@@ -1,5 +1,13 @@
 {
   "projects": {
     "default": "ms-producoes"
+  },
+  "targets": {
+    "ms-producoes": {
+      "hosting": {
+        "prd": ["ms-producoes"],
+        "dev": ["dev-ms-producoes"]
+      }
+    }
   }
 }

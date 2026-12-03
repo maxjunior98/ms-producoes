@@ -37,11 +37,22 @@ O projeto *MS Produções* serve como página web para estúdio de fotos e víde
 | `npm run build` | Gera o site estático na pasta `out`. |
 | `npm run lint` | Verifica o código com o ESLint. |
 | `npm run preview` | Gera o build e serve a pasta `out` localmente pelo emulador do Firebase Hosting, em `http://127.0.0.1:5000`. |
-| `npm run deploy` | Gera o build e publica no Firebase Hosting. |
+| `npm run deploy:dev` | Gera o build e publica manualmente no ambiente dev. |
+| `npm run deploy:prd` | Gera o build e publica manualmente no ambiente prd. |
 | `npm run start` | Não se aplica ao projeto: `next start` não funciona com exportação estática. Use `npm run preview`. |
 
 ## Deploy
 
+O deploy é automático pelo GitHub Actions (`.github/workflows/deploy.yml`), a cada push:
+
+| Branch | Ambiente | Endereço |
+|---|---|---|
+| `dev` | dev | https://dev-ms-producoes.web.app |
+| `main` | prd | https://ms-producoes.web.app |
+
+O workflow instala as dependências, roda o lint, gera o build e publica no site do Firebase Hosting correspondente. O ambiente dev envia o cabeçalho `X-Robots-Tag: noindex` para não aparecer em buscadores.
+
+Requer o segredo `FIREBASE_SERVICE_ACCOUNT_MS_PRODUCOES` no repositório do GitHub, com a chave JSON de uma conta de serviço do projeto Firebase.
 
 ## Licença
 

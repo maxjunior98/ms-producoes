@@ -1,0 +1,43 @@
+name: Deploy
+
+# dev  -> https://dev-ms-producoes.web.app
+# main -> https://ms-producoes.web.app
+on:
+  push:
+    branches:
+      - dev
+      - main
+
+concurrency:
+  group: deploy-${{ github.ref_name }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ github.ref_name == 'main' && 'prd' || 'dev' }}
+    env:
+      HOSTING_TARGET: ${{ github.ref_name == 'main' && 'prd' || 'dev' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run lint
+
+      - run: npm run build
+
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MS_PRODUCOES }}
+          projectId: ms-producoes
+          target: ${{ env.HOSTING_TARGET }}
+          channelId: live
