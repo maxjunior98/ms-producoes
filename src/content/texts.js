@@ -47,6 +47,38 @@ export const texts = {
     openPhoto: "Ampliar foto",
   },
 
+  contact: {
+    title: "Contato", // PROVISÓRIO
+    support: "Conte sobre o seu evento ou projeto. Respondemos pelo WhatsApp.", // PROVISÓRIO
+    labels: {
+      name: "Nome",
+      whatsapp: "WhatsApp",
+      email: "E-mail",
+      message: "Mensagem",
+      optional: "(opcional)",
+    },
+    submit: "Enviar",
+    submitting: "Enviando...",
+    privacy: "Seus dados são usados apenas para responder ao seu contato.",
+    errors: {
+      name: "Informe seu nome, com 2 a 80 caracteres.",
+      whatsapp: "Informe um WhatsApp com DDD, com 10 ou 11 dígitos.",
+      email: "Informe um e-mail válido ou deixe o campo em branco.",
+      message: "Escreva uma mensagem com 10 a 1.000 caracteres.",
+    },
+    success: "Mensagem enviada. Vamos responder pelo WhatsApp.",
+    openWhatsapp: "Abrir conversa no WhatsApp",
+    anotherMessage: "Enviar outra mensagem",
+    failure: "Não foi possível enviar a mensagem pelo site. Envie pelo WhatsApp.",
+    sendByWhatsapp: "Enviar pelo WhatsApp",
+    noJavascript: "O formulário precisa de JavaScript. Fale com a gente pelo WhatsApp:",
+    directTitle: "Fale direto", // PROVISÓRIO
+    // Modelo da mensagem de WhatsApp montada com os dados do formulário.
+    // {name} e {email} são trocados pelo que o visitante digitou.
+    messageGreeting: "Olá! Meu nome é {name}.",
+    messageEmail: "E-mail: {email}",
+  },
+
   notFound: {
     title: "Página não encontrada",
     message: "A página que você procura não existe ou foi movida.",
@@ -67,6 +99,11 @@ export const texts = {
       title: "Portfólio",
       description:
         "Fotos de eventos e de artistas feitas pela MS Produções no Paraná.", // PROVISÓRIO
+    },
+    contact: {
+      title: "Contato",
+      description:
+        "Fale com a MS Produções pelo formulário, pelo WhatsApp ou pelo Instagram.", // PROVISÓRIO
     },
     notFound: {
       title: "Página não encontrada",

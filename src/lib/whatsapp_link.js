@@ -11,3 +11,18 @@ export function buildWhatsappLink(message = texts.general.whatsappMessage) {
 export function buildInstagramLink() {
   return `https://www.instagram.com/${companyData.instagram}/`;
 }
+
+// Mensagem de WhatsApp montada com os dados do formulário de contato.
+// A linha do e-mail só entra quando o visitante informou um.
+export function buildContactMessage({ name, message, email }) {
+  const lines = [
+    texts.contact.messageGreeting.replace("{name}", name.trim()),
+    message.trim(),
+  ];
+
+  if (email && email.trim()) {
+    lines.push(texts.contact.messageEmail.replace("{email}", email.trim()));
+  }
+
+  return lines.join("\n");
+}
