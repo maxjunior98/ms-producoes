@@ -20,7 +20,7 @@ const cores = [
 
 export default function Demonstracao() {
   return (
-    <main>
+    <div>
       <Container className="pt-12">
         <h1 className="text-titulo-pagina font-semibold">Título de página (48 px)</h1>
         <p className="mt-4 text-subtitulo text-texto-secundario">Subtítulo (20 px), em texto secundário</p>
@@ -70,6 +70,6 @@ export default function Demonstracao() {
           <Campo id="demo_mensagem" rotulo="Mensagem" multilinha />
         </div>
       </Secao>
-    </main>
+    </div>
   );
 }
