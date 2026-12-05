@@ -1,15 +1,15 @@
-import Introducao from "@/components/home/introducao";
-import PreviaPortfolio from "@/components/home/previa_portfolio";
-import SecaoContato from "@/components/home/secao_contato";
-import SobreEmpresa from "@/components/home/sobre_empresa";
+import Hero from "@/components/home/hero";
+import PortfolioPreview from "@/components/home/portfolio_preview";
+import ContactSection from "@/components/home/contact_section";
+import AboutCompany from "@/components/home/about_company";
 
 export default function Home() {
   return (
     <>
-      <Introducao />
-      <SobreEmpresa />
-      <PreviaPortfolio />
-      <SecaoContato />
+      <Hero />
+      <AboutCompany />
+      <PortfolioPreview />
+      <ContactSection />
     </>
   );
 }

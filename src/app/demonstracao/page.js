@@ -1,75 +1,75 @@
-import Botao from "@/components/ui/botao";
-import Campo from "@/components/ui/campo";
+import Button from "@/components/ui/button";
 import Container from "@/components/ui/container";
-import Secao from "@/components/ui/secao";
+import Field from "@/components/ui/field";
+import Section from "@/components/ui/section";
 
 // Página temporária para conferir os padrões da T008. Deve ser removida.
 export const metadata = { title: "Demonstração de estilos", robots: { index: false } };
 
-const cores = [
-  ["fundo", "bg-fundo"],
-  ["superficie", "bg-superficie"],
-  ["borda", "bg-borda"],
-  ["texto", "bg-texto"],
-  ["texto-secundario", "bg-texto-secundario"],
-  ["destaque", "bg-destaque"],
-  ["sobre-destaque", "bg-sobre-destaque"],
-  ["erro", "bg-erro"],
-  ["sucesso", "bg-sucesso"],
+const colors = [
+  ["background", "bg-background"],
+  ["surface", "bg-surface"],
+  ["border", "bg-border"],
+  ["foreground", "bg-foreground"],
+  ["muted", "bg-muted"],
+  ["accent", "bg-accent"],
+  ["on-accent", "bg-on-accent"],
+  ["error", "bg-error"],
+  ["success", "bg-success"],
 ];
 
-export default function Demonstracao() {
+export default function Demo() {
   return (
     <div>
       <Container className="pt-12">
-        <h1 className="text-titulo-pagina font-semibold">Título de página (48 px)</h1>
-        <p className="mt-4 text-subtitulo text-texto-secundario">Subtítulo (20 px), em texto secundário</p>
+        <h1 className="text-page-title font-semibold">Título de página (48 px)</h1>
+        <p className="mt-4 text-subtitle text-muted">Subtítulo (20 px), em texto secundário</p>
       </Container>
 
-      <Secao id="textos" titulo="Título de seção (32 px)">
-        <p className="text-corrido">Texto corrido (16 px) sobre o fundo.</p>
-        <p className="text-pequeno text-texto-secundario">Texto pequeno (14 px), secundário.</p>
-        <div className="mt-6 rounded-md bg-superficie p-6">
-          <p className="text-corrido">Texto corrido sobre a superfície.</p>
-          <p className="text-pequeno text-texto-secundario">Texto secundário sobre a superfície.</p>
+      <Section id="textos" title="Título de seção (32 px)">
+        <p className="text-body">Texto corrido (16 px) sobre o fundo.</p>
+        <p className="text-small text-muted">Texto pequeno (14 px), secundário.</p>
+        <div className="mt-6 rounded-md bg-surface p-6">
+          <p className="text-body">Texto corrido sobre a superfície.</p>
+          <p className="text-small text-muted">Texto secundário sobre a superfície.</p>
         </div>
-      </Secao>
+      </Section>
 
-      <Secao id="cores" titulo="Cores">
+      <Section id="cores" title="Cores">
         <ul className="grid grid-cols-3 gap-4">
-          {cores.map(([nome, classe]) => (
-            <li key={nome} className="flex items-center gap-4">
-              <span className={`h-12 w-12 rounded-md border border-borda ${classe}`} />
-              <span>{nome}</span>
+          {colors.map(([name, colorClass]) => (
+            <li key={name} className="flex items-center gap-4">
+              <span className={`h-12 w-12 rounded-md border border-border ${colorClass}`} />
+              <span>{name}</span>
             </li>
           ))}
         </ul>
-      </Secao>
+      </Section>
 
-      <Secao id="botoes" titulo="Botões">
+      <Section id="botoes" title="Botões">
         <div className="flex flex-wrap gap-4">
-          <Botao>Principal</Botao>
-          <Botao variante="secundario">Secundário</Botao>
-          <Botao desabilitado>Principal desabilitado</Botao>
-          <Botao variante="secundario" desabilitado>
+          <Button>Principal</Button>
+          <Button variant="secondary">Secundário</Button>
+          <Button disabled>Principal desabilitado</Button>
+          <Button variant="secondary" disabled>
             Secundário desabilitado
-          </Botao>
-          <Botao href="/">Link interno</Botao>
-          <Botao variante="secundario" href="https://www.instagram.com/" externo>
+          </Button>
+          <Button href="/">Link interno</Button>
+          <Button variant="secondary" href="https://www.instagram.com/" external>
             Link externo
-          </Botao>
+          </Button>
         </div>
-      </Secao>
+      </Section>
 
-      <Secao id="campos" titulo="Campos">
+      <Section id="campos" title="Campos">
         <div className="grid max-w-xl gap-6">
-          <Campo id="demo_nome" rotulo="Nome" obrigatorio placeholder="Seu nome" />
-          <Campo id="demo_email" rotulo="E-mail" tipo="email" textoOpcional="(opcional)" />
-          <Campo id="demo_erro" rotulo="WhatsApp" tipo="tel" erro="Informe um telefone com DDD." />
-          <Campo id="demo_desabilitado" rotulo="Desabilitado" disabled defaultValue="Não editável" />
-          <Campo id="demo_mensagem" rotulo="Mensagem" multilinha />
+          <Field id="demo_name" label="Nome" required placeholder="Seu nome" />
+          <Field id="demo_email" label="E-mail" type="email" optionalText="(opcional)" />
+          <Field id="demo_error" label="WhatsApp" type="tel" error="Informe um telefone com DDD." />
+          <Field id="demo_disabled" label="Desabilitado" disabled defaultValue="Não editável" />
+          <Field id="demo_message" label="Mensagem" multiline />
         </div>
-      </Secao>
+      </Section>
     </div>
   );
 }

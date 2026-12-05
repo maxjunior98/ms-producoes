@@ -3,39 +3,39 @@
 /*
  * Padrões visuais do site. Este é o único lugar onde cores, tamanhos de texto
  * e medidas de página são definidos; os componentes usam só as classes geradas
- * a partir daqui (por exemplo: bg-fundo, text-titulo-secao, max-w-conteudo).
+ * a partir daqui (por exemplo: bg-background, text-section-title, max-w-page).
  */
 @theme {
   /* Fonte: a variável --font-inter é criada em src/app/layout.js. */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
   /* Cores (paleta provisória, até a marca ser definida). */
-  --color-fundo: #0b0b0d;
-  --color-superficie: #16161a;
-  --color-borda: #2a2a31;
-  --color-texto: #f4f4f5;
-  --color-texto-secundario: #a1a1aa;
-  --color-destaque: #f5b841;
-  --color-sobre-destaque: #0b0b0d;
-  --color-erro: #f87171;
-  --color-sucesso: #4ade80;
+  --color-background: #0b0b0d; /* fundo das páginas */
+  --color-surface: #16161a; /* cabeçalho, rodapé, cartões, campos */
+  --color-border: #2a2a31; /* divisórias e contorno de campos */
+  --color-foreground: #f4f4f5; /* títulos e texto corrido */
+  --color-muted: #a1a1aa; /* texto secundário */
+  --color-accent: #f5b841; /* botão principal, links, foco */
+  --color-on-accent: #0b0b0d; /* texto sobre a cor de destaque */
+  --color-error: #f87171;
+  --color-success: #4ade80;
 
   /* Escala de textos. */
-  --text-titulo-pagina: 3rem;
-  --text-titulo-pagina--line-height: 1.1;
-  --text-titulo-secao: 2rem;
-  --text-titulo-secao--line-height: 1.2;
-  --text-subtitulo: 1.25rem;
-  --text-subtitulo--line-height: 1.5;
-  --text-corrido: 1rem;
-  --text-corrido--line-height: 1.6;
-  --text-pequeno: 0.875rem;
-  --text-pequeno--line-height: 1.5;
+  --text-page-title: 3rem;
+  --text-page-title--line-height: 1.1;
+  --text-section-title: 2rem;
+  --text-section-title--line-height: 1.2;
+  --text-subtitle: 1.25rem;
+  --text-subtitle--line-height: 1.5;
+  --text-body: 1rem;
+  --text-body--line-height: 1.6;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.5;
 
   /* Tamanhos de página. */
-  --container-conteudo: 75rem;
-  --spacing-secao: 6rem;
-  --spacing-cabecalho: 4.5rem;
+  --container-page: 75rem; /* largura máxima do conteúdo */
+  --spacing-section: 6rem; /* espaço vertical entre seções */
+  --spacing-header: 4.5rem; /* altura do cabeçalho */
 }
 
 @layer base {
@@ -44,11 +44,11 @@
   }
 
   body {
-    @apply bg-fundo font-sans text-corrido text-texto antialiased;
+    @apply bg-background font-sans text-body text-foreground antialiased;
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-destaque);
+    outline: 2px solid var(--color-accent);
     outline-offset: 2px;
   }
 

@@ -1,9 +1,9 @@
 import { Inter } from "next/font/google";
-import Cabecalho from "@/components/layout/cabecalho";
-import LinkPular from "@/components/layout/link_pular";
-import Rodape from "@/components/layout/rodape";
-import { dadosEmpresa } from "@/content/dados_empresa";
-import { textos } from "@/content/textos";
+import Footer from "@/components/layout/footer";
+import Header from "@/components/layout/header";
+import SkipLink from "@/components/layout/skip_link";
+import { companyData } from "@/content/company_data";
+import { texts } from "@/content/texts";
 import "./globals.css";
 
 // Fonte única do site, embutida no build (sem chamada externa na visita).
@@ -16,17 +16,17 @@ const inter = Inter({
 // Metadados padrão. Cada página define só o próprio título e descrição;
 // o modelo acrescenta o nome da empresa ao título.
 export const metadata = {
-  metadataBase: new URL(dadosEmpresa.urlSite),
+  metadataBase: new URL(companyData.siteUrl),
   title: {
-    default: textos.metadados.home.titulo,
-    template: `%s - ${dadosEmpresa.nome}`,
+    default: texts.metadata.home.title,
+    template: `%s - ${companyData.name}`,
   },
-  description: textos.metadados.home.descricao,
+  description: texts.metadata.home.description,
   openGraph: {
     type: "website",
     locale: "pt_BR",
-    siteName: dadosEmpresa.nome,
-    images: ["/fotos/compartilhamento.jpg"],
+    siteName: companyData.name,
+    images: ["/photos/share.jpg"],
   },
 };
 
@@ -34,12 +34,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="pt-BR" className={inter.variable}>
       <body className="flex min-h-screen flex-col">
-        <LinkPular />
-        <Cabecalho />
+        <SkipLink />
+        <Header />
         <main id="conteudo" className="flex-1">
           {children}
         </main>
-        <Rodape />
+        <Footer />
       </body>
     </html>
   );
