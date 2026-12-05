@@ -37,6 +37,12 @@ export const texts = {
     },
   },
 
+  notFound: {
+    title: "Página não encontrada",
+    message: "A página que você procura não existe ou foi movida.",
+    button: "Retornar para Home Page",
+  },
+
   footer: {
     rights: "Todos os direitos reservados.",
   },
@@ -46,6 +52,9 @@ export const texts = {
       title: "MS Produções: fotografia de eventos e artistas no Paraná",
       description:
         "Fotografia de eventos e artistas, com base no sudoeste do Paraná e atendimento em todo o estado.", // PROVISÓRIO
+    },
+    notFound: {
+      title: "Página não encontrada",
     },
   },
 };
