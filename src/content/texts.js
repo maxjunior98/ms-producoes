@@ -37,6 +37,16 @@ export const texts = {
     },
   },
 
+  portfolio: {
+    title: "Portfólio", // PROVISÓRIO
+    support: "Uma seleção de trabalhos em eventos e com artistas.", // PROVISÓRIO
+    empty: "Em breve, novos trabalhos por aqui",
+    close: "Fechar",
+    previous: "Foto anterior",
+    next: "Próxima foto",
+    openPhoto: "Ampliar foto",
+  },
+
   notFound: {
     title: "Página não encontrada",
     message: "A página que você procura não existe ou foi movida.",
@@ -52,6 +62,11 @@ export const texts = {
       title: "MS Produções: fotografia de eventos e artistas no Paraná",
       description:
         "Fotografia de eventos e artistas, com base no sudoeste do Paraná e atendimento em todo o estado.", // PROVISÓRIO
+    },
+    portfolio: {
+      title: "Portfólio",
+      description:
+        "Fotos de eventos e de artistas feitas pela MS Produções no Paraná.", // PROVISÓRIO
     },
     notFound: {
       title: "Página não encontrada",

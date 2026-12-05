@@ -41,6 +41,9 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    /* Reserva o espaço da barra de rolagem, para a página não se deslocar
+       quando a rolagem é travada (foto ampliada do portfólio). */
+    scrollbar-gutter: stable;
   }
 
   body {
