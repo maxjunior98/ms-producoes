@@ -106,7 +106,7 @@ export default function ContactForm() {
           {texts.contact.success}
         </p>
 
-        <div className="mt-8 flex gap-4">
+        <div className="mt-8 flex flex-col gap-4 sm:flex-row">
           <Button
             href={buildWhatsappLink(buildContactMessage(values))}
             external
@@ -175,7 +175,7 @@ export default function ContactForm() {
       {/* Região anunciada por leitores de tela quando o envio falha. */}
       <div aria-live="polite">
         {status === "error" ? (
-          <div className="flex flex-col items-start gap-4">
+          <div className="flex flex-col gap-4 sm:items-start">
             <p className="text-error">{texts.contact.failure}</p>
             <Button
               variant="secondary"
@@ -189,7 +189,7 @@ export default function ContactForm() {
         ) : null}
       </div>
 
-      <div>
+      <div className="flex flex-col sm:flex-row">
         <Button type="submit" disabled={isSubmitting}>
           {isSubmitting ? texts.contact.submitting : texts.contact.submit}
         </Button>

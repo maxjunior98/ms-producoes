@@ -22,25 +22,38 @@
   --color-error: #ff8a8a;
   --color-success: #5ee08a;
 
-  /* Escala de textos. */
-  --text-page-title: 3rem;
+  /* Escala de textos. Os três primeiros valores são os do celular; a partir
+     de 1024 px eles crescem (ver "Tamanhos nas telas largas", mais abaixo). */
+  --text-page-title: 2.25rem;
   --text-page-title--line-height: 1.1;
-  --text-section-title: 2rem;
+  --text-section-title: 1.5rem;
   --text-section-title--line-height: 1.2;
-  --text-subtitle: 1.25rem;
+  --text-subtitle: 1.125rem;
   --text-subtitle--line-height: 1.5;
   --text-body: 1rem;
   --text-body--line-height: 1.6;
   --text-small: 0.875rem;
   --text-small--line-height: 1.5;
 
-  /* Tamanhos de página. */
+  /* Tamanhos de página. Os dois últimos também são os do celular. */
   --container-page: 75rem; /* largura máxima do conteúdo */
-  --spacing-section: 6rem; /* espaço vertical entre seções */
-  --spacing-header: 4.5rem; /* altura do cabeçalho */
+  --spacing-section: 3.5rem; /* espaço vertical entre seções */
+  --spacing-header: 4rem; /* altura do cabeçalho */
 }
 
 @layer base {
+  /* Tamanhos nas telas largas (notebook em diante, prefixo `lg`). As classes
+     geradas leem estas variáveis; por isso basta trocar o valor aqui. */
+  @media (min-width: 64rem) {
+    :root {
+      --text-page-title: 3rem;
+      --text-section-title: 2rem;
+      --text-subtitle: 1.25rem;
+      --spacing-section: 6rem;
+      --spacing-header: 4.5rem;
+    }
+  }
+
   html {
     scroll-behavior: smooth;
     /* Reserva o espaço da barra de rolagem, para a página não se deslocar

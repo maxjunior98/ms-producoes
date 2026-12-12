@@ -5,7 +5,7 @@ import { texts } from "@/content/texts";
 export default function AboutServices() {
   return (
     <Section id="services" title={texts.about.services.title}>
-      <ul className="grid grid-cols-2 gap-6">
+      <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6">
         {texts.about.services.items.map((item) => (
           <li key={item.title} className="rounded-md border border-border bg-surface p-6">
             <h3 className="text-subtitle font-semibold">{item.title}</h3>

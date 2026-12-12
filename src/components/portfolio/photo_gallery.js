@@ -59,7 +59,7 @@ export default function PhotoGallery({ photos }) {
 
   return (
     <>
-      <ul className="columns-3 gap-4 2xl:columns-4">
+      <ul className="columns-1 gap-4 sm:columns-2 lg:columns-3 2xl:columns-4">
         {photos.map((photo, index) => (
           <li key={photo.id} className="mb-4 break-inside-avoid">
             {/* Sem JavaScript, o link abre o arquivo grande direto. */}

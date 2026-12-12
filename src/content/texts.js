@@ -15,6 +15,8 @@ export const texts = {
     about: "Sobre",
     portfolio: "Portfólio",
     contact: "Contato",
+    open: "Abrir menu",
+    close: "Fechar menu",
   },
 
   home: {
