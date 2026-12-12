@@ -21,10 +21,9 @@ export const texts = {
     slogan: "Fotografia de eventos e artistas no Paraná.", // PROVISÓRIO
     about: {
       title: "Sobre a empresa", // PROVISÓRIO
-      paragraphs: [
-        "A MS Produções fotografa eventos e artistas: shows, festivais, espetáculos, apresentações e ensaios de divulgação.", // PROVISÓRIO
-        "Somos dois fotógrafos com base no sudoeste do Paraná e atendemos em todo o estado.", // PROVISÓRIO
-      ],
+      summary:
+        "A MS Produções fotografa eventos e artistas: festas, shows, espetáculos e ensaios de divulgação. A base é o sudoeste do Paraná, com atendimento em todo o estado.", // PROVISÓRIO
+      link: "Saiba mais",
     },
     portfolio: {
       title: "Portfólio", // PROVISÓRIO
@@ -34,6 +33,67 @@ export const texts = {
       title: "Contato", // PROVISÓRIO
       callToAction: "Conte sobre o seu evento ou projeto. Respondemos pelo WhatsApp.", // PROVISÓRIO
       link: "Enviar mensagem",
+    },
+  },
+
+  // PROVISÓRIO: todos os textos da página Sobre foram escritos a partir do
+  // plano de negócio e ainda precisam ser revistos pela empresa.
+  about: {
+    title: "Sobre",
+    support: "Fotografia de eventos e de artistas, do primeiro contato à entrega das fotos.",
+    services: {
+      title: "O que fazemos",
+      items: [
+        {
+          title: "Eventos",
+          text: "Aniversários, festas de 15 anos, casamentos civis, confraternizações e eventos de empresas, com cobertura do início ao fim.",
+        },
+        {
+          title: "Shows e apresentações",
+          text: "Cobertura de palco e de bastidor para músicos, bandas e DJs, com fotos prontas para divulgar o trabalho.",
+        },
+        {
+          title: "Espetáculos",
+          text: "Dança e teatro: fotos de cena para escolas, companhias e grupos, feitas durante a apresentação.",
+        },
+        {
+          title: "Ensaios de divulgação",
+          text: "Retratos para artistas, atores e modelos usarem em redes sociais, material de imprensa e inscrições em editais.",
+        },
+      ],
+    },
+    process: {
+      title: "Como trabalhamos",
+      steps: [
+        {
+          title: "Contato",
+          text: "Você conta a data, o local e o tipo de trabalho pelo WhatsApp ou pelo formulário do site.",
+        },
+        {
+          title: "Combinado",
+          text: "Enviamos a proposta com o que está incluído, o valor e o prazo de entrega, e a data fica reservada.",
+        },
+        {
+          title: "Dia do trabalho",
+          text: "Chegamos antes do horário marcado e fotografamos conforme o que foi combinado.",
+        },
+        {
+          title: "Entrega",
+          text: "As fotos são selecionadas, tratadas e entregues em uma galeria online, dentro do prazo combinado.",
+        },
+      ],
+    },
+    region: {
+      title: "Onde atuamos",
+      paragraphs: [
+        "Nossa base fica no sudoeste do Paraná, na região de Pato Branco, Francisco Beltrão e Dois Vizinhos.",
+        "Atendemos em todo o estado. Para trabalhos fora da região, o deslocamento é combinado na proposta.",
+      ],
+    },
+    callToAction: {
+      title: "Vamos conversar",
+      text: "Conte sobre o seu evento ou projeto. Respondemos pelo WhatsApp.",
+      contactLink: "Enviar mensagem pelo site",
     },
   },
 
@@ -97,6 +157,11 @@ export const texts = {
       title: "MS Produções: fotografia de eventos e artistas no Paraná",
       description:
         "Fotografia de eventos e artistas, com base no sudoeste do Paraná e atendimento em todo o estado.", // PROVISÓRIO
+    },
+    about: {
+      title: "Sobre",
+      description:
+        "O que a MS Produções faz, como trabalha e onde atende: fotografia de eventos e artistas no Paraná.", // PROVISÓRIO
     },
     portfolio: {
       title: "Portfólio",

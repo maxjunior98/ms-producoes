@@ -1,15 +1,20 @@
+import Link from "next/link";
 import Section from "@/components/ui/section";
 import { texts } from "@/content/texts";
 
-// Seção "Sobre a empresa" da Home. É o destino do item "Sobre" do menu.
+// Resumo "Sobre a empresa" da Home, com link para a página Sobre.
 export default function AboutCompany() {
   return (
     <Section id="about" title={texts.home.about.title}>
-      <div className="flex max-w-3xl flex-col gap-4">
-        {texts.home.about.paragraphs.map((paragraph) => (
-          <p key={paragraph}>{paragraph}</p>
-        ))}
-      </div>
+      <p className="max-w-3xl">{texts.home.about.summary}</p>
+      <p className="mt-6">
+        <Link
+          href="/about"
+          className="text-accent underline underline-offset-4 hover:no-underline"
+        >
+          {texts.home.about.link}
+        </Link>
+      </p>
     </Section>
   );
 }
