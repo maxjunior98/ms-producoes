@@ -7,7 +7,7 @@ import { buildInstagramLink, buildWhatsappLink } from "@/lib/whatsapp_link";
 // Seção de contato da Home: botões diretos e link para a página de contato.
 export default function ContactSection() {
   return (
-    <Section id="contato" title={texts.home.contact.title}>
+    <Section id="contact" title={texts.home.contact.title}>
       <p className="max-w-3xl">{texts.home.contact.callToAction}</p>
 
       <div className="mt-8 flex items-center gap-4">
@@ -18,7 +18,7 @@ export default function ContactSection() {
           {texts.general.instagram}
         </Button>
         <Link
-          href="/contato"
+          href="/contact"
           className="ml-4 text-accent underline underline-offset-4 hover:no-underline"
         >
           {texts.home.contact.link}

@@ -59,7 +59,8 @@ export const texts = {
     },
     submit: "Enviar",
     submitting: "Enviando...",
-    privacy: "Seus dados são usados apenas para responder ao seu contato.",
+    privacy:
+      "Seus dados são enviados por um serviço de formulários e usados apenas para responder ao seu contato.",
     errors: {
       name: "Informe seu nome, com 2 a 80 caracteres.",
       whatsapp: "Informe um WhatsApp com DDD, com 10 ou 11 dígitos.",
@@ -77,6 +78,8 @@ export const texts = {
     // {name} e {email} são trocados pelo que o visitante digitou.
     messageGreeting: "Olá! Meu nome é {name}.",
     messageEmail: "E-mail: {email}",
+    // Assunto do e-mail que a empresa recebe. {name} é o nome do visitante.
+    emailSubject: "Contato pelo site - {name}",
   },
 
   notFound: {

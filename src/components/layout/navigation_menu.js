@@ -7,9 +7,9 @@ import { texts } from "@/content/texts";
 // "Sobre" é uma seção da Home, não uma página; por isso nunca fica marcado.
 const menuItems = [
   { label: texts.menu.home, href: "/", canBeCurrent: true },
-  { label: texts.menu.about, href: "/#sobre", canBeCurrent: false },
+  { label: texts.menu.about, href: "/#about", canBeCurrent: false },
   { label: texts.menu.portfolio, href: "/portfolio", canBeCurrent: true },
-  { label: texts.menu.contact, href: "/contato", canBeCurrent: true },
+  { label: texts.menu.contact, href: "/contact", canBeCurrent: true },
 ];
 
 // Menu principal. Roda no navegador só para destacar o item da página atual.
