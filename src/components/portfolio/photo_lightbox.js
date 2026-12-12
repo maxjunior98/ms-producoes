@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useLayoutEffect, useRef } from "react";
+import { ChevronLeftIcon, ChevronRightIcon, CloseIcon } from "@/components/ui/icons";
 import { largePath } from "@/content/photo_list";
 import { texts } from "@/content/texts";
 
@@ -106,9 +107,7 @@ export default function PhotoLightbox({ photos, index, onClose, onChange }) {
         onClick={requestClose}
         className={`${buttonStyle} right-6 top-6`}
       >
-        <svg aria-hidden="true" viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-          <path d="M6 6l12 12M18 6L6 18" />
-        </svg>
+        <CloseIcon className="h-6 w-6" />
       </button>
 
       {hasNavigation && (
@@ -122,9 +121,7 @@ export default function PhotoLightbox({ photos, index, onClose, onChange }) {
             onClick={() => hasPrevious && onChange(index - 1)}
             className={`${buttonStyle} left-6 top-1/2 -translate-y-1/2 ${hasPrevious ? "" : disabledStyle}`}
           >
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M15 5l-7 7 7 7" />
-            </svg>
+            <ChevronLeftIcon className="h-6 w-6" />
           </button>
           <button
             type="button"
@@ -133,9 +130,7 @@ export default function PhotoLightbox({ photos, index, onClose, onChange }) {
             onClick={() => hasNext && onChange(index + 1)}
             className={`${buttonStyle} right-6 top-1/2 -translate-y-1/2 ${hasNext ? "" : disabledStyle}`}
           >
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M9 5l7 7-7 7" />
-            </svg>
+            <ChevronRightIcon className="h-6 w-6" />
           </button>
         </>
       )}

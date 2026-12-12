@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const baseStyle =
-  "inline-flex h-12 items-center justify-center rounded-md px-6 text-body font-medium transition-colors";
+  "inline-flex h-12 items-center justify-center gap-2 rounded-md px-6 text-body font-medium transition-colors";
 
 const variantStyle = {
   primary: "bg-accent text-on-accent hover:bg-accent/85",
@@ -11,13 +11,15 @@ const variantStyle = {
 const disabledStyle = "cursor-not-allowed opacity-50";
 
 // Botão padrão do site. Com `href` vira link (interno ou externo);
-// sem `href`, é um <button>.
+// sem `href`, é um <button>. `icon` recebe um componente de ícone, que é
+// desenhado antes do texto.
 export default function Button({
   variant = "primary",
   href,
   external = false,
   disabled = false,
   type = "button",
+  icon: IconComponent,
   className = "",
   children,
   ...rest
@@ -29,10 +31,17 @@ export default function Button({
     className,
   ].join(" ");
 
+  const content = (
+    <>
+      {IconComponent ? <IconComponent /> : null}
+      {children}
+    </>
+  );
+
   if (href && external) {
     return (
       <a href={href} target="_blank" rel="noopener noreferrer" className={classes} {...rest}>
-        {children}
+        {content}
       </a>
     );
   }
@@ -40,7 +49,7 @@ export default function Button({
   if (href) {
     return (
       <Link href={href} className={classes} {...rest}>
-        {children}
+        {content}
       </Link>
     );
   }

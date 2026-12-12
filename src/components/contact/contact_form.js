@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Button from "@/components/ui/button";
+import { WhatsappIcon } from "@/components/ui/icons";
 import Field from "@/components/ui/field";
 import { texts } from "@/content/texts";
 import { sendContactEmail } from "@/lib/contact_submission";
@@ -106,7 +107,11 @@ export default function ContactForm() {
         </p>
 
         <div className="mt-8 flex gap-4">
-          <Button href={buildWhatsappLink(buildContactMessage(values))} external>
+          <Button
+            href={buildWhatsappLink(buildContactMessage(values))}
+            external
+            icon={WhatsappIcon}
+          >
             {texts.contact.openWhatsapp}
           </Button>
           <Button variant="secondary" onClick={handleReset}>
@@ -124,7 +129,11 @@ export default function ContactForm() {
       <noscript>
         <p className="rounded-md border border-border bg-surface p-4">
           {texts.contact.noJavascript}{" "}
-          <a href={buildWhatsappLink()} className="text-accent underline underline-offset-4">
+          <a
+            href={buildWhatsappLink()}
+            className="inline-flex items-center gap-2 align-bottom text-accent underline underline-offset-4"
+          >
+            <WhatsappIcon className="h-4 w-4" />
             {texts.general.whatsapp}
           </a>
         </p>
@@ -171,6 +180,7 @@ export default function ContactForm() {
             <Button
               variant="secondary"
               href={buildWhatsappLink(buildContactMessage(values))}
+              icon={WhatsappIcon}
               external
             >
               {texts.contact.sendByWhatsapp}

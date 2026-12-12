@@ -1,9 +1,10 @@
 import Container from "@/components/ui/container";
+import { InstagramIcon, WhatsappIcon } from "@/components/ui/icons";
 import { companyData } from "@/content/company_data";
 import { texts } from "@/content/texts";
 import { buildInstagramLink, buildWhatsappLink } from "@/lib/whatsapp_link";
 
-const linkStyle = "transition-colors hover:text-foreground";
+const linkStyle = "inline-flex items-center gap-2 transition-colors hover:text-foreground";
 
 // Rodapé comum a todas as páginas.
 export default function Footer() {
@@ -26,6 +27,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className={linkStyle}
             >
+              <WhatsappIcon className="h-4 w-4" />
               {texts.general.whatsapp}
             </a>
           </li>
@@ -36,6 +38,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className={linkStyle}
             >
+              <InstagramIcon className="h-4 w-4" />
               {texts.general.instagram}
             </a>
           </li>

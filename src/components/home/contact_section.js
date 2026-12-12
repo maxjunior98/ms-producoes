@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Button from "@/components/ui/button";
+import { InstagramIcon, WhatsappIcon } from "@/components/ui/icons";
 import Section from "@/components/ui/section";
 import { texts } from "@/content/texts";
 import { buildInstagramLink, buildWhatsappLink } from "@/lib/whatsapp_link";
@@ -11,10 +12,10 @@ export default function ContactSection() {
       <p className="max-w-3xl">{texts.home.contact.callToAction}</p>
 
       <div className="mt-8 flex items-center gap-4">
-        <Button href={buildWhatsappLink()} external>
+        <Button href={buildWhatsappLink()} external icon={WhatsappIcon}>
           {texts.general.whatsapp}
         </Button>
-        <Button variant="secondary" href={buildInstagramLink()} external>
+        <Button variant="secondary" href={buildInstagramLink()} external icon={InstagramIcon}>
           {texts.general.instagram}
         </Button>
         <Link

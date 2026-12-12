@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import Button from "@/components/ui/button";
+import { WhatsappIcon } from "@/components/ui/icons";
 import PhotoLightbox from "@/components/portfolio/photo_lightbox";
 import { largePath, smallPath } from "@/content/photo_list";
 import { texts } from "@/content/texts";
@@ -48,7 +49,7 @@ export default function PhotoGallery({ photos }) {
       <div>
         <p className="text-subtitle text-muted">{texts.portfolio.empty}</p>
         <div className="mt-8">
-          <Button href={buildWhatsappLink()} external>
+          <Button href={buildWhatsappLink()} external icon={WhatsappIcon}>
             {texts.general.whatsapp}
           </Button>
         </div>

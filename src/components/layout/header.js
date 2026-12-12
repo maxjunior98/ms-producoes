@@ -1,6 +1,7 @@
 import Link from "next/link";
 import NavigationMenu from "@/components/layout/navigation_menu";
 import Button from "@/components/ui/button";
+import { WhatsappIcon } from "@/components/ui/icons";
 import Container from "@/components/ui/container";
 import { companyData } from "@/content/company_data";
 import { texts } from "@/content/texts";
@@ -18,7 +19,7 @@ export default function Header() {
 
         <div className="flex items-center gap-8">
           <NavigationMenu />
-          <Button href={buildWhatsappLink()} external className="h-10">
+          <Button href={buildWhatsappLink()} external icon={WhatsappIcon} className="h-10">
             {texts.general.whatsapp}
           </Button>
         </div>

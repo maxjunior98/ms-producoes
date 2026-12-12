@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Button from "@/components/ui/button";
+import { InstagramIcon, WhatsappIcon } from "@/components/ui/icons";
 import Container from "@/components/ui/container";
 import { companyData } from "@/content/company_data";
 import { texts } from "@/content/texts";
@@ -27,10 +28,10 @@ export default function Hero() {
         <p className="mt-4 max-w-2xl text-subtitle">{texts.home.slogan}</p>
 
         <div className="mt-8 flex gap-4">
-          <Button href={buildWhatsappLink()} external>
+          <Button href={buildWhatsappLink()} external icon={WhatsappIcon}>
             {texts.general.whatsapp}
           </Button>
-          <Button variant="secondary" href={buildInstagramLink()} external>
+          <Button variant="secondary" href={buildInstagramLink()} external icon={InstagramIcon}>
             {texts.general.instagram}
           </Button>
         </div>
