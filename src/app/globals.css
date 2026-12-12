@@ -9,16 +9,18 @@
   /* Fonte: a variável --font-inter é criada em src/app/layout.js. */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
-  /* Cores (paleta provisória, até a marca ser definida). */
-  --color-background: #0b0b0d; /* fundo das páginas */
-  --color-surface: #16161a; /* cabeçalho, rodapé, cartões, campos */
-  --color-border: #2a2a31; /* divisórias e contorno de campos */
-  --color-foreground: #f4f4f5; /* títulos e texto corrido */
-  --color-muted: #a1a1aa; /* texto secundário */
-  --color-accent: #f5b841; /* botão principal, links, foco */
-  --color-on-accent: #0b0b0d; /* texto sobre a cor de destaque */
-  --color-error: #f87171;
-  --color-success: #4ade80;
+  /* Cores (paleta azul, provisória até a marca ser definida).
+     A paleta anterior está guardada em theme_backup_dark.css. */
+  --color-background: #0a1628; /* fundo das páginas */
+  --color-surface: #12233d; /* cabeçalho, rodapé, cartões, campos */
+  --color-border: #2b4a78; /* divisórias */
+  --color-field-border: #5479b3; /* contorno de campos (3,6:1 sobre a superfície) */
+  --color-foreground: #f1f5f9; /* títulos e texto corrido */
+  --color-muted: #a8b8cf; /* texto secundário */
+  --color-accent: #6cb6ff; /* botão principal, links, foco */
+  --color-on-accent: #0a1628; /* texto sobre a cor de destaque */
+  --color-error: #ff8a8a;
+  --color-success: #5ee08a;
 
   /* Escala de textos. */
   --text-page-title: 3rem;

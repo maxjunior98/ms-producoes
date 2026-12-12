@@ -14,7 +14,7 @@ export default function Field({
   ...rest
 }) {
   const errorId = `${id}_error`;
-  const classes = `${fieldStyle} ${error ? "border-error" : "border-border"}`;
+  const classes = `${fieldStyle} ${error ? "border-error" : "border-field-border"}`;
   const accessibility = {
     "aria-invalid": error ? true : undefined,
     "aria-describedby": error ? errorId : undefined,

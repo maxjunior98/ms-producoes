@@ -1,0 +1,22 @@
+/*
+ * BACKUP PARADO: paleta escura com destaque âmbar, usada até o sprint 02.
+ * Nenhum arquivo importa este CSS; ele não entra no site.
+ *
+ * Para voltar a esta paleta:
+ *   1. copie as nove cores abaixo para o bloco @theme de globals.css,
+ *      no lugar das atuais;
+ *   2. em globals.css, dê a --color-field-border o mesmo valor de
+ *      --color-border (#2a2a31), porque esta paleta usava uma cor só para
+ *      divisórias e contorno de campos.
+ */
+@theme {
+  --color-background: #0b0b0d; /* fundo das páginas */
+  --color-surface: #16161a; /* cabeçalho, rodapé, cartões, campos */
+  --color-border: #2a2a31; /* divisórias e contorno de campos */
+  --color-foreground: #f4f4f5; /* títulos e texto corrido */
+  --color-muted: #a1a1aa; /* texto secundário */
+  --color-accent: #f5b841; /* botão principal, links, foco */
+  --color-on-accent: #0b0b0d; /* texto sobre a cor de destaque */
+  --color-error: #f87171;
+  --color-success: #4ade80;
+}

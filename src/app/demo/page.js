@@ -3,13 +3,14 @@ import Container from "@/components/ui/container";
 import Field from "@/components/ui/field";
 import Section from "@/components/ui/section";
 
-// Página temporária para conferir os padrões da T008. Deve ser removida.
+// Página temporária para conferir os padrões visuais. Deve ser removida.
 export const metadata = { title: "Demonstração de estilos", robots: { index: false } };
 
 const colors = [
   ["background", "bg-background"],
   ["surface", "bg-surface"],
   ["border", "bg-border"],
+  ["field-border", "bg-field-border"],
   ["foreground", "bg-foreground"],
   ["muted", "bg-muted"],
   ["accent", "bg-accent"],
