@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Button from "@/components/ui/button";
+import { WhatsappIcon } from "@/components/ui/icons";
 import Field from "@/components/ui/field";
 import { texts } from "@/content/texts";
 import { sendContactEmail } from "@/lib/contact_submission";
@@ -105,8 +106,12 @@ export default function ContactForm() {
           {texts.contact.success}
         </p>
 
-        <div className="mt-8 flex gap-4">
-          <Button href={buildWhatsappLink(buildContactMessage(values))} external>
+        <div className="mt-8 flex flex-col gap-4 sm:flex-row">
+          <Button
+            href={buildWhatsappLink(buildContactMessage(values))}
+            external
+            icon={WhatsappIcon}
+          >
             {texts.contact.openWhatsapp}
           </Button>
           <Button variant="secondary" onClick={handleReset}>
@@ -124,7 +129,11 @@ export default function ContactForm() {
       <noscript>
         <p className="rounded-md border border-border bg-surface p-4">
           {texts.contact.noJavascript}{" "}
-          <a href={buildWhatsappLink()} className="text-accent underline underline-offset-4">
+          <a
+            href={buildWhatsappLink()}
+            className="inline-flex items-center gap-2 align-bottom text-accent underline underline-offset-4"
+          >
+            <WhatsappIcon className="h-4 w-4" />
             {texts.general.whatsapp}
           </a>
         </p>
@@ -166,11 +175,12 @@ export default function ContactForm() {
       {/* Região anunciada por leitores de tela quando o envio falha. */}
       <div aria-live="polite">
         {status === "error" ? (
-          <div className="flex flex-col items-start gap-4">
+          <div className="flex flex-col gap-4 sm:items-start">
             <p className="text-error">{texts.contact.failure}</p>
             <Button
               variant="secondary"
               href={buildWhatsappLink(buildContactMessage(values))}
+              icon={WhatsappIcon}
               external
             >
               {texts.contact.sendByWhatsapp}
@@ -179,7 +189,7 @@ export default function ContactForm() {
         ) : null}
       </div>
 
-      <div>
+      <div className="flex flex-col sm:flex-row">
         <Button type="submit" disabled={isSubmitting}>
           {isSubmitting ? texts.contact.submitting : texts.contact.submit}
         </Button>

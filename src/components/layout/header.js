@@ -1,6 +1,8 @@
 import Link from "next/link";
+import MobileMenu from "@/components/layout/mobile_menu";
 import NavigationMenu from "@/components/layout/navigation_menu";
 import Button from "@/components/ui/button";
+import { WhatsappIcon } from "@/components/ui/icons";
 import Container from "@/components/ui/container";
 import { companyData } from "@/content/company_data";
 import { texts } from "@/content/texts";
@@ -8,17 +10,21 @@ import { buildWhatsappLink } from "@/lib/whatsapp_link";
 
 // Cabeçalho comum a todas as páginas, fixo no topo ao rolar.
 // O nome em texto ocupa o lugar da logo, que ainda não existe.
+// No celular e no tablet, o menu fica atrás de um botão; a partir de
+// notebook, aparece em linha, com o botão de WhatsApp.
 export default function Header() {
   return (
     <header className="sticky top-0 z-40 h-header border-b border-border bg-surface">
-      <Container className="flex h-full items-center justify-between gap-8">
-        <Link href="/" className="text-subtitle font-semibold">
+      <Container className="flex h-full items-center justify-between gap-4 lg:gap-8">
+        <Link href="/" className="flex min-h-11 items-center text-subtitle font-semibold">
           {companyData.name}
         </Link>
 
-        <div className="flex items-center gap-8">
+        <MobileMenu />
+
+        <div className="hidden items-center gap-8 lg:flex">
           <NavigationMenu />
-          <Button href={buildWhatsappLink()} external className="h-10">
+          <Button href={buildWhatsappLink()} external icon={WhatsappIcon} size="compact">
             {texts.general.whatsapp}
           </Button>
         </div>

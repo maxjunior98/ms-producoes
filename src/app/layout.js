@@ -36,7 +36,7 @@ export default function RootLayout({ children }) {
       <body className="flex min-h-screen flex-col">
         <SkipLink />
         <Header />
-        <main id="conteudo" className="flex-1">
+        <main id="content" className="flex-1">
           {children}
         </main>
         <Footer />

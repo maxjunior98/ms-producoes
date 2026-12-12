@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import Button from "@/components/ui/button";
+import { WhatsappIcon } from "@/components/ui/icons";
 import PhotoLightbox from "@/components/portfolio/photo_lightbox";
 import { largePath, smallPath } from "@/content/photo_list";
 import { texts } from "@/content/texts";
@@ -48,7 +49,7 @@ export default function PhotoGallery({ photos }) {
       <div>
         <p className="text-subtitle text-muted">{texts.portfolio.empty}</p>
         <div className="mt-8">
-          <Button href={buildWhatsappLink()} external>
+          <Button href={buildWhatsappLink()} external icon={WhatsappIcon}>
             {texts.general.whatsapp}
           </Button>
         </div>
@@ -58,7 +59,7 @@ export default function PhotoGallery({ photos }) {
 
   return (
     <>
-      <ul className="columns-3 gap-4 2xl:columns-4">
+      <ul className="columns-1 gap-4 sm:columns-2 lg:columns-3 2xl:columns-4">
         {photos.map((photo, index) => (
           <li key={photo.id} className="mb-4 break-inside-avoid">
             {/* Sem JavaScript, o link abre o arquivo grande direto. */}

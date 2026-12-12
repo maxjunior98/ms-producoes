@@ -5,7 +5,7 @@ import { texts } from "@/content/texts";
 export default function SkipLink() {
   return (
     <a
-      href="#conteudo"
+      href="#content"
       className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-accent focus:px-4 focus:py-2 focus:text-on-accent"
     >
       {texts.general.skipToContent}

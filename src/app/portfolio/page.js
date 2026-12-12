@@ -15,7 +15,7 @@ export default function Portfolio() {
       <h1 className="text-page-title font-semibold">{texts.portfolio.title}</h1>
       <p className="mt-4 max-w-2xl text-subtitle text-muted">{texts.portfolio.support}</p>
 
-      <div className="mt-12">
+      <div className="mt-8 lg:mt-12">
         <PhotoGallery photos={photoList} />
       </div>
     </Container>

@@ -9,36 +9,51 @@
   /* Fonte: a variável --font-inter é criada em src/app/layout.js. */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
-  /* Cores (paleta provisória, até a marca ser definida). */
-  --color-background: #0b0b0d; /* fundo das páginas */
-  --color-surface: #16161a; /* cabeçalho, rodapé, cartões, campos */
-  --color-border: #2a2a31; /* divisórias e contorno de campos */
-  --color-foreground: #f4f4f5; /* títulos e texto corrido */
-  --color-muted: #a1a1aa; /* texto secundário */
-  --color-accent: #f5b841; /* botão principal, links, foco */
-  --color-on-accent: #0b0b0d; /* texto sobre a cor de destaque */
-  --color-error: #f87171;
-  --color-success: #4ade80;
+  /* Cores (paleta azul, provisória até a marca ser definida).
+     A paleta anterior está guardada em theme_backup_dark.css. */
+  --color-background: #0a1628; /* fundo das páginas */
+  --color-surface: #12233d; /* cabeçalho, rodapé, cartões, campos */
+  --color-border: #2b4a78; /* divisórias */
+  --color-field-border: #5479b3; /* contorno de campos (3,6:1 sobre a superfície) */
+  --color-foreground: #f1f5f9; /* títulos e texto corrido */
+  --color-muted: #a8b8cf; /* texto secundário */
+  --color-accent: #6cb6ff; /* botão principal, links, foco */
+  --color-on-accent: #0a1628; /* texto sobre a cor de destaque */
+  --color-error: #ff8a8a;
+  --color-success: #5ee08a;
 
-  /* Escala de textos. */
-  --text-page-title: 3rem;
+  /* Escala de textos. Os três primeiros valores são os do celular; a partir
+     de 1024 px eles crescem (ver "Tamanhos nas telas largas", mais abaixo). */
+  --text-page-title: 2.25rem;
   --text-page-title--line-height: 1.1;
-  --text-section-title: 2rem;
+  --text-section-title: 1.5rem;
   --text-section-title--line-height: 1.2;
-  --text-subtitle: 1.25rem;
+  --text-subtitle: 1.125rem;
   --text-subtitle--line-height: 1.5;
   --text-body: 1rem;
   --text-body--line-height: 1.6;
   --text-small: 0.875rem;
   --text-small--line-height: 1.5;
 
-  /* Tamanhos de página. */
+  /* Tamanhos de página. Os dois últimos também são os do celular. */
   --container-page: 75rem; /* largura máxima do conteúdo */
-  --spacing-section: 6rem; /* espaço vertical entre seções */
-  --spacing-header: 4.5rem; /* altura do cabeçalho */
+  --spacing-section: 3.5rem; /* espaço vertical entre seções */
+  --spacing-header: 4rem; /* altura do cabeçalho */
 }
 
 @layer base {
+  /* Tamanhos nas telas largas (notebook em diante, prefixo `lg`). As classes
+     geradas leem estas variáveis; por isso basta trocar o valor aqui. */
+  @media (min-width: 64rem) {
+    :root {
+      --text-page-title: 3rem;
+      --text-section-title: 2rem;
+      --text-subtitle: 1.25rem;
+      --spacing-section: 6rem;
+      --spacing-header: 4.5rem;
+    }
+  }
+
   html {
     scroll-behavior: smooth;
     /* Reserva o espaço da barra de rolagem, para a página não se deslocar
