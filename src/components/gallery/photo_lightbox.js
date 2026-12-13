@@ -16,7 +16,7 @@ const disabledStyle = "cursor-not-allowed opacity-30 hover:bg-surface/80";
 // Deslocamento mínimo do dedo, em pixels, para o gesto trocar de foto.
 const swipeThreshold = 50;
 
-// Foto ampliada do portfólio, sobre a página. Fecha pelo botão, pelo clique
+// Foto ampliada da galeria, sobre a página. Fecha pelo botão, pelo clique
 // fora da foto, pela tecla Esc e pelo botão voltar do navegador. Troca de
 // foto pelos botões, pelas setas do teclado e, no toque, arrastando para os
 // lados.
@@ -150,7 +150,7 @@ export default function PhotoLightbox({ photos, index, onClose, onChange }) {
 
       <button
         type="button"
-        aria-label={texts.portfolio.close}
+        aria-label={texts.gallery.close}
         onClick={requestClose}
         className={`${buttonStyle} right-4 top-4 sm:right-6 sm:top-6`}
       >
@@ -165,7 +165,7 @@ export default function PhotoLightbox({ photos, index, onClose, onChange }) {
               laterais. */}
           <button
             type="button"
-            aria-label={texts.portfolio.previous}
+            aria-label={texts.gallery.previous}
             aria-disabled={!hasPrevious}
             onClick={() => hasPrevious && onChange(index - 1)}
             className={`${buttonStyle} ${sideStyle} left-4 sm:left-6 ${hasPrevious ? "" : disabledStyle}`}
@@ -174,7 +174,7 @@ export default function PhotoLightbox({ photos, index, onClose, onChange }) {
           </button>
           <button
             type="button"
-            aria-label={texts.portfolio.next}
+            aria-label={texts.gallery.next}
             aria-disabled={!hasNext}
             onClick={() => hasNext && onChange(index + 1)}
             className={`${buttonStyle} ${sideStyle} right-4 sm:right-6 ${hasNext ? "" : disabledStyle}`}

@@ -4,12 +4,12 @@ import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import Button from "@/components/ui/button";
 import { WhatsappIcon } from "@/components/ui/icons";
-import PhotoLightbox from "@/components/portfolio/photo_lightbox";
+import PhotoLightbox from "@/components/gallery/photo_lightbox";
 import { largePath, smallPath } from "@/content/photo_list";
 import { texts } from "@/content/texts";
 import { buildWhatsappLink } from "@/lib/whatsapp_link";
 
-// Grade de fotos do portfólio. As fotos são distribuídas em colunas e
+// Grade de fotos da galeria. As fotos são distribuídas em colunas e
 // mantêm a proporção original. O clique amplia a foto sobre a página.
 export default function PhotoGallery({ photos }) {
   const [openIndex, setOpenIndex] = useState(null);
@@ -47,7 +47,7 @@ export default function PhotoGallery({ photos }) {
   if (photos.length === 0) {
     return (
       <div>
-        <p className="text-subtitle text-muted">{texts.portfolio.empty}</p>
+        <p className="text-subtitle text-muted">{texts.gallery.empty}</p>
         <div className="mt-8">
           <Button href={buildWhatsappLink()} external icon={WhatsappIcon}>
             {texts.general.whatsapp}
@@ -65,7 +65,7 @@ export default function PhotoGallery({ photos }) {
             {/* Sem JavaScript, o link abre o arquivo grande direto. */}
             <a
               href={largePath(photo.id)}
-              aria-label={`${texts.portfolio.openPhoto}: ${photo.alt}`}
+              aria-label={`${texts.gallery.openPhoto}: ${photo.alt}`}
               onClick={(event) => handlePhotoClick(event, index)}
               className="block overflow-hidden rounded-md"
             >

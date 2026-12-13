@@ -1,6 +1,7 @@
-// Fotos do portfólio, na ordem de exibição. A prévia da Home usa as primeiras.
+// Fotos da galeria, na ordem de exibição. As fotos usadas na Home são
+// escolhidas em home_photos.js.
 //
-// Cada foto tem dois arquivos em public/photos/portfolio/:
+// Cada foto tem dois arquivos em public/photos/gallery/:
 //   <id>_s.jpg  versão pequena (800 px de largura), usada na grade
 //   <id>_l.jpg  versão grande (2000 px no lado maior), usada na foto ampliada
 //
@@ -8,8 +9,9 @@
 // `largeWidth` e `largeHeight`, as do arquivo grande. Medida errada
 // distorce a foto na tela.
 //
-// As fotos da câmera (6000 x 3368 px) são reduzidas antes de entrar aqui;
-// o arquivo original não fica no projeto.
+// Foto nova: coloque o original em new_photos/ e rode `npm run photos`. O
+// comando gera os dois arquivos e inclui a foto no início desta lista; depois
+// é só escrever o `alt`. O arquivo original não fica no projeto.
 const cameraLandscape = { width: 800, height: 449, largeWidth: 2000, largeHeight: 1123 };
 const cameraPortrait = { width: 800, height: 1425, largeWidth: 1123, largeHeight: 2000 };
 
@@ -18,6 +20,14 @@ const landscape = { width: 800, height: 533, largeWidth: 2000, largeHeight: 1333
 const portrait = { width: 800, height: 1200, largeWidth: 1333, largeHeight: 2000 };
 
 export const photoList = [
+  {
+    id: "dj_crowd",
+    alt: "DJ tocando em uma festa à noite, visto por trás do público, com luzes vermelhas e azuis",
+    width: 800,
+    height: 449,
+    largeWidth: 2000,
+    largeHeight: 1123,
+  },
   {
     id: "party_group",
     alt: "Grupo de amigos reunido em uma festa universitária, sorrindo para a câmera com copos na mão",
@@ -48,9 +58,9 @@ export const photoList = [
 ];
 
 export function smallPath(id) {
-  return `/photos/portfolio/${id}_s.jpg`;
+  return `/photos/gallery/${id}_s.jpg`;
 }
 
 export function largePath(id) {
-  return `/photos/portfolio/${id}_l.jpg`;
+  return `/photos/gallery/${id}_l.jpg`;
 }

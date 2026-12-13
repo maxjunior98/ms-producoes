@@ -5,6 +5,6 @@ import { texts } from "@/content/texts";
 export const menuItems = [
   { label: texts.menu.home, href: "/" },
   { label: texts.menu.about, href: "/about" },
-  { label: texts.menu.portfolio, href: "/portfolio" },
+  { label: texts.menu.gallery, href: "/gallery" },
   { label: texts.menu.contact, href: "/contact" },
 ];

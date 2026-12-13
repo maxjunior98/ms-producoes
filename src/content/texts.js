@@ -13,7 +13,7 @@ export const texts = {
     label: "Principal",
     home: "Início",
     about: "Sobre",
-    portfolio: "Portfólio",
+    gallery: "Galeria",
     contact: "Contato",
     open: "Abrir menu",
     close: "Fechar menu",
@@ -27,9 +27,9 @@ export const texts = {
         "A MS Produções fotografa eventos e artistas: festas, shows, espetáculos e ensaios de divulgação. A base é o sudoeste do Paraná, com atendimento em todo o estado.", // PROVISÓRIO
       link: "Saiba mais",
     },
-    portfolio: {
-      title: "Portfólio", // PROVISÓRIO
-      button: "Ver portfólio",
+    gallery: {
+      title: "Galeria",
+      button: "Ver Galeria Completa",
     },
     contact: {
       title: "Contato", // PROVISÓRIO
@@ -99,8 +99,8 @@ export const texts = {
     },
   },
 
-  portfolio: {
-    title: "Portfólio", // PROVISÓRIO
+  gallery: {
+    title: "Galeria",
     support: "Uma seleção de trabalhos em eventos e com artistas.", // PROVISÓRIO
     empty: "Em breve, novos trabalhos por aqui",
     close: "Fechar",
@@ -165,8 +165,8 @@ export const texts = {
       description:
         "O que a MS Produções faz, como trabalha e onde atende: fotografia de eventos e artistas no Paraná.", // PROVISÓRIO
     },
-    portfolio: {
-      title: "Portfólio",
+    gallery: {
+      title: "Galeria",
       description:
         "Fotos de eventos e de artistas feitas pela MS Produções no Paraná.", // PROVISÓRIO
     },

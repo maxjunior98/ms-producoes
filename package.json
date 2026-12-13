@@ -10,6 +10,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "photos": "node scripts/compress_photos.mjs",
     "preview": "npm run build && firebase emulators:start --only hosting:dev --project dev",
     "deploy:dev": "npm run build && firebase deploy --only hosting:dev --project dev",
     "deploy:prd": "npm run build && firebase deploy --only hosting:prd --project prd"
@@ -23,6 +24,7 @@
     "@tailwindcss/turbopack": "4.3.3",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "sharp": "0.35.6",
     "tailwindcss": "4.3.3"
   }
 }
