@@ -20,15 +20,18 @@ export const texts = {
   },
 
   home: {
-    slogan: "Registre seus melhores momentos", // PROVISÓRIO
+    slogan: "Registre seus melhores momentos",
     about: {
       title: "Sobre a empresa", // PROVISÓRIO
-      summary:
-        "A MS Produções fotografa eventos e artistas: festas, shows, espetáculos e ensaios de divulgação. A base é o sudoeste do Paraná, com atendimento em todo o estado.", // PROVISÓRIO
+      // Um parágrafo por item, na ordem em que aparecem.
+      paragraphs: [
+        "A MS Produções vem com uma missão clara: registrar os melhores momentos para nossos clientes.",
+        "A MS Produções trabalha com fotografias de eventos, artistas, fotos profissionais e perfil, buscando qualidade e eficiência na entrega e satisfação de seus clientes.",
+        "Contamos com fotógrafos especializados no cenário de eventos e profissional, buscando atender todo o estado do Paraná.",
+      ],
       link: "Saiba mais",
     },
     gallery: {
-      title: "Galeria",
       button: "Ver Galeria Completa",
     },
     contact: {
@@ -156,7 +159,7 @@ export const texts = {
 
   metadata: {
     home: {
-      title: "MS Produções: fotografia de eventos e artistas no Paraná",
+      title: "MS Produções",
       description:
         "Fotografia de eventos e artistas, com base no sudoeste do Paraná e atendimento em todo o estado.", // PROVISÓRIO
     },
