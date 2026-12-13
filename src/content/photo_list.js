@@ -8,11 +8,31 @@
 // `largeWidth` e `largeHeight`, as do arquivo grande. Medida errada
 // distorce a foto na tela.
 //
-// PROVISÓRIO: todas as fotos abaixo são imagens de teste.
+// As fotos da câmera (6000 x 3368 px) são reduzidas antes de entrar aqui;
+// o arquivo original não fica no projeto.
+const cameraLandscape = { width: 800, height: 449, largeWidth: 2000, largeHeight: 1123 };
+const cameraPortrait = { width: 800, height: 1425, largeWidth: 1123, largeHeight: 2000 };
+
+// PROVISÓRIO: as fotos "placeholder" são imagens de teste.
 const landscape = { width: 800, height: 533, largeWidth: 2000, largeHeight: 1333 };
 const portrait = { width: 800, height: 1200, largeWidth: 1333, largeHeight: 2000 };
 
 export const photoList = [
+  {
+    id: "party_group",
+    alt: "Grupo de amigos reunido em uma festa universitária, sorrindo para a câmera com copos na mão",
+    ...cameraLandscape,
+  },
+  {
+    id: "dj_performance",
+    alt: "DJ concentrado na mesa de som, com um painel iluminado em azul e roxo ao fundo",
+    ...cameraPortrait,
+  },
+  {
+    id: "party_friends",
+    alt: "Quatro amigos posando em um evento durante o dia, dois deles com camisas de beisebol",
+    ...cameraLandscape,
+  },
   { id: "placeholder_01", alt: "Foto provisória 1", ...landscape },
   { id: "placeholder_02", alt: "Foto provisória 2", ...portrait },
   { id: "placeholder_03", alt: "Foto provisória 3", ...landscape },

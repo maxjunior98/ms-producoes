@@ -20,7 +20,7 @@ export const texts = {
   },
 
   home: {
-    slogan: "Fotografia de eventos e artistas no Paraná.", // PROVISÓRIO
+    slogan: "Registre seus melhores momentos", // PROVISÓRIO
     about: {
       title: "Sobre a empresa", // PROVISÓRIO
       summary:
